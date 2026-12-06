@@ -3,6 +3,7 @@
   'use strict';
   const PAGES = [
     ['index.html', '速览', 'Overview'],
+    ['notes.html', '单页笔记', 'Notes'],
     ['lectures.html', '讲义', 'Lectures'],
     ['homework.html', '作业', 'Homework'],
     ['methods.html', '题目处理', 'Problem types'],
